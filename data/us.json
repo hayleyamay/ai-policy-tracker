@@ -1,12 +1,66 @@
 [
   {
+    "title": "Open-Source AI Leadership Act",
+    "date": "2026-09-16",
+    "action": "Ordered to be Reported by the Yeas and Nays: 26 - 21.",
+    "chamber": "House",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10152",
+    "source": "US Congress",
+    "summary": "The Open\u2011Source AI Leadership Act is a proposed law aimed at encouraging the development and sharing of AI technologies through open\u2011source platforms, promoting transparency and collaboration among developers, researchers, and the public. It would likely require AI firms and research institutions to release code, datasets, and documentation to foster innovation, reduce monopolistic control, and ensure safer, more accountable AI systems."
+  },
+  {
+    "title": "Advancing Uniform Disclosure of Investments and Transparency of Artificial Intelligence Act",
+    "date": "2026-11-19",
+    "action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+    "chamber": "Senate",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5785",
+    "source": "US Congress",
+    "summary": "This act establishes consistent rules for companies to disclose how they invest in and deploy artificial intelligence. It also requires those companies to provide clear, accessible information about the AI systems they use, including data sources, design choices, and decision\u2011making processes."
+  },
+  {
+    "title": "K\u201312 AI Literacy and Readiness Act of 2026",
+    "date": "2026-08-04",
+    "action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+    "chamber": "Senate",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5225",
+    "source": "US Congress",
+    "summary": "This act aims to integrate AI literacy into K\u201112 education, ensuring students develop skills to use, evaluate, and create AI responsibly. It also outlines requirements for schools to provide resources, teacher training, and curriculum guidelines to prepare both students and educators for an AI\u2011enabled future."
+  },
+  {
+    "title": "No Adversarial AI Act",
+    "date": "2025-06-25",
+    "action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+    "chamber": "Senate",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2177",
+    "source": "US Congress",
+    "summary": "The policy document states that there is no legislative act specifically addressing adversarial AI. Consequently, there are no formal regulations or guidelines governing the development or deployment of adversarial AI systems."
+  },
+  {
+    "title": "Generative AI Terrorism Risk Assessment Act",
+    "date": "2026-06-11",
+    "action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+    "chamber": "Senate",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4762",
+    "source": "US Congress",
+    "summary": "The Generative AI Terrorism Risk Assessment Act requires developers and providers of generative AI systems to evaluate and document how their technology could be used to plan or execute terrorist activities, and to report those findings to regulators. It also mandates the implementation of safeguards and monitoring measures to mitigate any identified risks of misuse."
+  },
+  {
+    "title": "Children's Artificial Intelligence Toy Safety Act of 2026",
+    "date": "2026-11-30",
+    "action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 737.",
+    "chamber": "Senate",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5171",
+    "source": "US Congress",
+    "summary": "The Children\u2019s Artificial Intelligence Toy Safety Act of 2026 is a law that sets safety and privacy requirements for AI\u2011driven toys intended for children. It mandates that manufacturers provide clear disclosures, limit data collection, and certify that the AI behaves predictably to protect kids from harmful or inappropriate content."
+  },
+  {
     "title": "Stop AI Price Gouging and Wage Fixing Act of 2025",
     "date": "2025-07-23",
     "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on the Judiciary, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
     "chamber": "House",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/4640",
     "source": "US Congress",
-    "summary": "The Stop AI Price Gouging and Wage Fixing Act of 2025 seeks to curb unfair pricing practices and wage manipulation by AI firms. It proposes new rules and penalties to ensure fair competition and protect employees and consumers."
+    "summary": "The Stop AI Price Gouging and Wage Fixing Act of 2025 seeks to curb companies from overcharging consumers for AI services and from using AI to manipulate workers\u2019 wages. It proposes new regulations and oversight to ensure fair pricing and protect employees from wage exploitation."
   },
   {
     "title": "BRIDGE AI Act",
@@ -15,7 +69,7 @@
     "chamber": "House",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11055",
     "source": "US Congress",
-    "summary": "The BRIDGE AI Act is a proposed framework that seeks to establish clear guidelines and standards for the development, deployment, and use of artificial intelligence across various industries. It aims to bridge the gap between innovative AI technologies and public safety by ensuring transparency, accountability, and ethical considerations in AI systems."
+    "summary": "The BRIDGE AI Act establishes a framework for responsible AI development and deployment, promoting transparency, accountability, and collaboration among developers, regulators, and the public. It aims to build trust in AI systems, ensuring they benefit society while mitigating potential risks."
   },
   {
     "title": "Strategy for Public Health Preparedness and Response to Artificial Intelligence Threats",
@@ -24,16 +78,7 @@
     "chamber": "Senate",
     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/501",
     "source": "US Congress",
-    "summary": "This strategy explains how public health organizations can get ready for and deal with dangers that could arise from AI technologies. It offers guidance on monitoring AI progress, creating protective steps, and working together with different groups to keep communities safe."
-  },
-  {
-    "title": "A bill to require the Securities and Exchange Commission to issue rules relating to the use of artificial intelligence by public companies, and for other purposes.",
-    "date": "2026-11-19",
-    "action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-    "chamber": "Senate",
-    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5785",
-    "source": "US Congress",
-    "summary": "The bill would compel the Securities and Exchange Commission (SEC) to create regulations governing how publicly traded companies use artificial intelligence. It also includes additional provisions beyond AI use that affect public companies and the SEC\u2019s oversight."
+    "summary": "The policy outlines a framework for public health agencies to anticipate and mitigate risks posed by emerging artificial intelligence technologies that could threaten public health. It establishes guidelines for monitoring AI developments, coordinating cross\u2011sector responses, and building resilience against potential AI\u2011related threats."
   },
   {
     "title": "Reliable Artificial Intelligence Research Act of 2026",
@@ -42,7 +87,7 @@
     "chamber": "House",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/10594",
     "source": "US Congress",
-    "summary": "The Reliable Artificial Intelligence Research Act of 2026 aims to strengthen the safety, accountability, and transparency of AI development. It establishes new standards and oversight mechanisms for researchers to ensure AI systems are reliable before deployment."
+    "summary": "The Reliable Artificial Intelligence Research Act of 2026 sets forth rules to make sure that AI systems are trustworthy, safe, and work as intended. It requires researchers and companies to validate their models, disclose data sources, and provide oversight to prevent harm."
   },
   {
     "title": "To direct the Secretary of Homeland Security, acting through the Director of the Cybersecurity and Infrastructure Security Agency, to establish a Critical Infrastructure AI Cyber Defense Pilot Program, and for other purposes.",
@@ -51,7 +96,7 @@
     "chamber": "House",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/10519",
     "source": "US Congress",
-    "summary": "The policy directs the Secretary of Homeland Security, through the Cybersecurity and Infrastructure Security Agency, to establish a pilot program that uses AI to help defend critical infrastructure from cyber attacks. It also includes additional provisions to support and oversee that program."
+    "summary": "The policy directs the Secretary of Homeland Security, through the Director of the Cybersecurity and Infrastructure Security Agency, to establish a pilot program that uses artificial intelligence to strengthen cyber defense for critical infrastructure. It aims to test and evaluate AI technologies to protect essential services and systems from cyber threats."
   },
   {
     "title": "CISA Securing AI Task Force Act",
@@ -60,7 +105,7 @@
     "chamber": "House",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/10752",
     "source": "US Congress",
-    "summary": "The CISA Securing AI Task Force Act creates a dedicated team within the Cybersecurity and Infrastructure Security Agency to focus on protecting and hardening artificial intelligence systems across the U.S. It outlines the task force\u2019s role in developing best\u2011practice guidelines, coordinating with industry and government partners, and responding to AI\u2011related cyber threats."
+    "summary": "The CISA Securing AI Task Force Act is a law that sets up a federal task force to protect the nation's artificial\u2011intelligence systems from cyber threats. It outlines roles for agencies, develops security standards, and promotes cooperation to keep AI infrastructure safe and reliable."
   },
   {
     "title": "CREATE AI Act of 2025",
@@ -69,7 +114,7 @@
     "chamber": "House",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/2385",
     "source": "US Congress",
-    "summary": "The CREATE AI Act of 2025 sets rules for developing and using artificial intelligence to protect people\u2019s rights and safety. It outlines standards for transparency, accountability, and risk assessment so that AI systems are safe, fair, and reliable."
+    "summary": "The CREATE AI Act of 2025 establishes a comprehensive framework to guide the responsible development and deployment of artificial intelligence, emphasizing transparency, safety, and ethical use. It mandates risk assessments, data governance standards, and oversight mechanisms to protect users, ensure accountability, and promote fair and trustworthy AI systems."
   },
   {
     "title": "Preventing Algorithmic Collusion Act of 2025",
@@ -78,7 +123,7 @@
     "chamber": "Senate",
     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/232",
     "source": "US Congress",
-    "summary": "The Preventing Algorithmic Collusion Act of 2025 seeks to stop firms from using AI and algorithmic systems to coordinate prices or other market behaviors that harm competition. It establishes rules, monitoring mechanisms, and penalties to ensure that automated decision-making remains fair and non\u2011collusive."
+    "summary": "The Preventing Algorithmic Collusion Act of 2025 is a law designed to stop companies from using AI and automated systems to secretly coordinate prices or other competitive behaviors. It establishes rules and penalties to ensure that algorithms cannot conspire to manipulate markets and protects fair competition."
   },
   {
     "title": "Small Business Artificial Intelligence Training Act of 2026",
@@ -87,7 +132,7 @@
     "chamber": "Senate",
     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3888",
     "source": "US Congress",
-    "summary": "The Small Business Artificial Intelligence Training Act of 2026 is designed to help small businesses acquire and use AI technologies by offering grants and training programs. By making AI tools more accessible, the act aims to boost competitiveness and innovation within the small business sector."
+    "summary": "The Small Business Artificial Intelligence Training Act of 2026 establishes a nationwide program that offers free or heavily subsidized AI training courses, workshops, and resources to help small businesses adopt and use AI technologies. It also provides funding for local training centers and incentives for businesses that implement AI solutions to improve productivity and competitiveness."
   },
   {
     "title": "To amend the Homeland Security Act of 2002 to establish within the Cybersecurity and Infrastructure Security Agency the National Cyber and AI Investigations Board to investigate significant cyber incidents, cyber incidents involving terrorism, and cyber incidents involving artificial intelligence, to determine root causes and develop recommendations to prevent similar incidents and address terrorism threats to the United States, including threats relating to the malicious use of information systems or artificial intelligence by covered foreign adversaries, including terrorist organizations, and for other purposes.",
@@ -96,34 +141,7 @@
     "chamber": "House",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11046",
     "source": "US Congress",
-    "summary": "This amendment creates a National Cyber and AI Investigations Board inside the Cybersecurity and Infrastructure Security Agency to study major cyber incidents, especially those involving terrorism or artificial intelligence. The board will determine root causes, recommend prevention strategies, and help counter threats from foreign adversaries and terrorist groups that misuse information systems or AI."
-  },
-  {
-    "title": "Artificial Intelligence Environmental Impacts Act of 2026",
-    "date": "2026-06-08",
-    "action": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-    "chamber": "House",
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9183",
-    "source": "US Congress",
-    "summary": "This act requires AI developers to evaluate and reduce the environmental impacts of their systems, such as energy consumption and electronic waste. It establishes standards, reporting obligations, and penalties to encourage sustainable AI practices."
-  },
-  {
-    "title": "Artificial Intelligence Data Center Moratorium Act",
-    "date": "2026-03-25",
-    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-    "chamber": "Senate",
-    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4214",
-    "source": "US Congress",
-    "summary": "The Artificial Intelligence Data Center Moratorium Act proposes a temporary pause on the construction of new data centers that support artificial intelligence. The law aims to address environmental impacts, high energy use, and community concerns while the government reviews best practices for AI infrastructure."
-  },
-  {
-    "title": "Artificial Intelligence Environmental Impacts Act of 2026",
-    "date": "2026-06-09",
-    "action": "Read twice and referred to the Committee on Environment and Public Works.",
-    "chamber": "Senate",
-    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4727",
-    "source": "US Congress",
-    "summary": "The Artificial Intelligence Environmental Impacts Act of 2026 aims to regulate how AI technologies affect the environment and to reduce their ecological footprint. It sets guidelines for developers, monitors AI-related energy use, and promotes greener practices across the industry."
+    "summary": "This bill would create a new board within the Cybersecurity and Infrastructure Security Agency that investigates major cyber incidents, especially those involving artificial intelligence or terrorism. The board would identify root causes and recommend ways to prevent future attacks and protect the United States from foreign and terrorist threats."
   },
   {
     "title": "Artificial Intelligence Data Center Moratorium Act",
@@ -132,7 +150,34 @@
     "chamber": "House",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/9442",
     "source": "US Congress",
-    "summary": "The Artificial Intelligence Data Center Moratorium Act proposes a temporary pause on building and operating new data centers for AI work. It aims to protect the environment and manage resource use while the government studies more sustainable ways to support AI infrastructure."
+    "summary": "The Artificial Intelligence Data Center Moratorium Act imposes a temporary pause on the construction and operation of large data centers specifically built for AI workloads, giving regulators time to evaluate their social, economic, and environmental effects. It requires stakeholders to review current practices and submit proposals for how to proceed before any new AI data centers can be built or expanded."
+  },
+  {
+    "title": "Artificial Intelligence Environmental Impacts Act of 2026",
+    "date": "2026-06-09",
+    "action": "Read twice and referred to the Committee on Environment and Public Works.",
+    "chamber": "Senate",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4727",
+    "source": "US Congress",
+    "summary": "The Artificial Intelligence Environmental Impacts Act of 2026 is a law designed to regulate the environmental consequences of AI development and deployment. It aims to establish guidelines, reporting requirements, and mitigation strategies to reduce carbon emissions, resource use, and overall ecological footprint of AI technologies."
+  },
+  {
+    "title": "Artificial Intelligence Data Center Moratorium Act",
+    "date": "2026-03-25",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "chamber": "Senate",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4214",
+    "source": "US Congress",
+    "summary": "The Artificial Intelligence Data Center Moratorium Act proposes to pause the construction and operation of new AI data centers while authorities assess their environmental, economic, and societal impacts. It seeks to ensure responsible deployment of AI infrastructure by temporarily halting expansion until comprehensive guidelines and safeguards are established."
+  },
+  {
+    "title": "Artificial Intelligence Environmental Impacts Act of 2026",
+    "date": "2026-06-08",
+    "action": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "chamber": "House",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9183",
+    "source": "US Congress",
+    "summary": "The Artificial Intelligence Environmental Impacts Act of 2026 requires developers and operators of AI systems to assess and reduce their environmental footprints. It establishes reporting standards, incentives for energy\u2011efficient models, and penalties for non\u2011compliance to promote sustainable AI practices."
   },
   {
     "title": "American AI Security Act",
@@ -141,7 +186,7 @@
     "chamber": "House",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/10981",
     "source": "US Congress",
-    "summary": "The American AI Security Act is a U.S. law that sets rules and standards for developing, testing, and deploying artificial\u2011intelligence systems to protect people from harm. It requires companies to report risks, implement safety measures, and gives the government authority to enforce these requirements."
+    "summary": "The American AI Security Act is proposed legislation that aims to safeguard national security by establishing rules for the safe development, deployment, and use of artificial intelligence technologies. It calls for federal oversight, risk assessments, and collaboration with industry to prevent misuse and mitigate potential threats posed by AI."
   },
   {
     "title": "Sectoral AI Governance Act of 2026",
@@ -150,7 +195,7 @@
     "chamber": "House",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/9125",
     "source": "US Congress",
-    "summary": "The Sectoral AI Governance Act of 2026 establishes a framework for regulating artificial intelligence across key industries, requiring companies to follow safety, transparency, and accountability standards tailored to each sector. It creates specialized oversight bodies and compliance mechanisms to ensure AI systems are used responsibly and ethically."
+    "summary": "The Sectoral AI Governance Act of 2026 establishes sector\u2011specific rules and oversight to ensure AI is used responsibly across different industries. It promotes transparency, accountability, and safety in AI deployment by setting tailored standards, licensing requirements, and enforcement mechanisms for each sector."
   },
   {
     "title": "Expressing the sense of the House of Representatives that Congress must refuse to provide any additional funds or exceptional regulatory support to companies or financial institutions facing insolvency or financial collapse due to exposures to acute stress within the artificial intelligence market and must provide support to all harmed Americans instead.",
@@ -159,7 +204,7 @@
     "chamber": "House",
     "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1642",
     "source": "US Congress",
-    "summary": "The House of Representatives urges Congress to refuse extra funding or special regulatory aid to companies or financial institutions that are at risk of insolvency because of AI\u2011market stresses. Instead, the policy calls for providing assistance to all Americans who have been harmed by these circumstances."
+    "summary": "The House says Congress should not give extra money or special regulatory help to companies or banks that are at risk of collapse because of stress in the AI market. Instead, Congress should focus on helping all Americans who have been harmed."
   },
   {
     "title": "VET Artificial Intelligence Act",
@@ -168,7 +213,7 @@
     "chamber": "Senate",
     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2615",
     "source": "US Congress",
-    "summary": "The VET Artificial Intelligence Act sets out rules for using AI tools in vocational education and training, emphasizing safety, transparency, and privacy. It also establishes standards for data protection, accountability, and ethical deployment of AI in training programs."
+    "summary": "The VET Artificial Intelligence Act is a legislative proposal that aims to regulate the use of artificial intelligence in veterinary medicine, ensuring safety, transparency, and accountability. It establishes guidelines and standards for AI applications in animal health care, from diagnostics to treatment planning, to protect both animals and stakeholders."
   },
   {
     "title": "Doctors Not AI Act of 2026",
@@ -177,7 +222,7 @@
     "chamber": "House",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/10210",
     "source": "US Congress",
-    "summary": "This act mandates that all medical diagnoses, prescriptions, and treatments must be performed or approved by licensed human doctors, not by autonomous AI systems. It establishes strict regulatory oversight and penalties for any healthcare provider that relies on AI for patient care without adequate human supervision."
+    "summary": "The Doctors Not AI Act of 2026 bans the use of artificial intelligence to diagnose, treat, or provide medical care, ensuring that only licensed human doctors handle patient interactions. It also creates enforcement mechanisms and penalties for healthcare providers who rely on AI instead of qualified medical professionals."
   },
   {
     "title": "Algorithmic Accountability Act of 2025",
@@ -186,6 +231,6 @@
     "chamber": "House",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/5511",
     "source": "US Congress",
-    "summary": "The Algorithmic Accountability Act of 2025 requires companies that use automated decision\u2011making systems to conduct risk assessments and disclose their impact on fairness, privacy, and safety. It aims to increase transparency and protect consumers from biased or harmful algorithmic decisions."
+    "summary": "The Algorithmic Accountability Act of 2025 aims to make the use of automated decision-making systems more transparent and fair. It proposes that companies assess their algorithms for bias, privacy risks, and safety before deploying them to protect consumers and promote responsible AI development."
   }
 ]
