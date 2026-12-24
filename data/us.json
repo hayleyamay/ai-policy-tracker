@@ -6,151 +6,16 @@
     "chamber": "House",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/8881",
     "source": "US Congress",
-    "summary": "The SBA Artificial Intelligence Utilization Act of 2026 sets out how the Small Business Administration must use AI tools in its programs. It focuses on making those AI systems transparent, fair, and accountable to protect small businesses and the consumers they serve."
+    "summary": "The SBA Artificial Intelligence Utilization Act of 2026 establishes rules and guidelines for how the Small Business Administration can develop, deploy, and use AI technologies. It aims to ensure responsible, ethical AI practices, protect data privacy, and promote transparency and accountability in AI\u2011driven services for small businesses."
   },
   {
-    "title": "NIST Nest of AI Expertise Act",
-    "date": "2026-12-11",
-    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-    "chamber": "Senate",
-    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5932",
-    "source": "US Congress",
-    "summary": "The NIST Nest of AI Expertise Act is designed to create a supportive environment for AI professionals by providing funding, training, and collaboration opportunities. It aims to strengthen the nation\u2019s AI capabilities and ensure experts have the resources and infrastructure needed to drive innovation responsibly."
-  },
-  {
-    "title": "Fraudulent Artificial Intelligence Regulations (FAIR) Elections Act of 2026",
-    "date": "2026-06-11",
-    "action": "Read twice and referred to the Committee on Rules and Administration.",
-    "chamber": "Senate",
-    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4774",
-    "source": "US Congress",
-    "summary": "The Fraudulent Artificial Intelligence Regulations (FAIR) Elections Act of 2026 aims to prevent the use of deceptive or manipulative AI technologies in U.S. elections by setting strict guidelines and penalties for their deployment. It establishes oversight mechanisms, requires transparency in AI tools used for campaigning, and imposes fines and potential criminal charges for violations to protect the integrity of the electoral process."
-  },
-  {
-    "title": "To exempt AI data centers from bonus depreciation and require data center operators to submit certain information relating to electricity and water use by data centers, and for other purposes.",
-    "date": "2026-12-17",
-    "action": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-    "chamber": "House",
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11568",
-    "source": "US Congress",
-    "summary": "This policy exempts AI data centers from bonus depreciation. It also requires data center operators to submit information about their electricity and water consumption."
-  },
-  {
-    "title": "To authorize appropriations for the Center for AI Standards and Innovation, and for other purposes.",
+    "title": "Funding for AI Evaluations Act",
     "date": "2026-12-17",
     "action": "Referred to the House Committee on Science, Space, and Technology.",
     "chamber": "House",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11563",
     "source": "US Congress",
-    "summary": "The bill authorizes federal funding for the Center for AI Standards and Innovation, a new organization aimed at creating guidelines and best practices for AI technology. It also provides appropriations for other related projects or initiatives."
-  },
-  {
-    "title": "To provide wage insurance and transition support to workers displaced by AI-related workforce reductions, primarily funded by royalties on AI model revenue, and for other purposes.",
-    "date": "2026-12-17",
-    "action": "Referred to the Committee on Ways and Means, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-    "chamber": "House",
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11577",
-    "source": "US Congress",
-    "summary": "This policy proposes a fund that offers wage insurance and transition support for workers displaced by AI-driven job cuts. It will be mainly financed through royalties on AI model revenues, with additional resources allocated for other related initiatives."
-  },
-  {
-    "title": "To require reporting to the Energy Information Administration of energy and water consumption by artificial intelligence data centers, and for other purposes.",
-    "date": "2026-12-17",
-    "action": "Referred to the House Committee on Energy and Commerce.",
-    "chamber": "House",
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11554",
-    "source": "US Congress",
-    "summary": "The policy mandates that artificial intelligence data centers report their energy and water consumption to the Energy Information Administration. This reporting will help track and manage the environmental impact of AI infrastructure."
-  },
-  {
-    "title": "A resolution expressing the sense of the Senate that the taxpayers of the United States must not be responsible for the bailout of artificial intelligence companies, their executives, or their investors, and that Congress must address the warning signs of systemic financial risk.",
-    "date": "2026-12-10",
-    "action": "Referred to the Committee on Banking, Housing, and Urban Affairs. (text: CR S6169-6170)",
-    "chamber": "Senate",
-    "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/995",
-    "source": "US Congress",
-    "summary": "This resolution states that U.S. taxpayers should not bear the cost of bailouts for AI companies, their executives, or investors. It also urges Congress to investigate and address warning signs of systemic financial risk."
-  },
-  {
-    "title": "A bill to amend the Worker Adjustment and Retraining Notification Act to support workers who are subject to an employment loss and increase visibility of the impact of artificial intelligence on employment, and for other purposes.",
-    "date": "2026-12-17",
-    "action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-    "chamber": "Senate",
-    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6035",
-    "source": "US Congress",
-    "summary": "This bill proposes changes to the Worker Adjustment and Retraining Notification Act to help workers who lose jobs. It also aims to increase transparency about how artificial intelligence impacts employment and includes other related provisions."
-  },
-  {
-    "title": "A bill to require reporting to the Energy Information Administration of energy and water consumption by artificial intelligence data centers, and for other purposes.",
-    "date": "2026-12-17",
-    "action": "Read twice and referred to the Committee on Energy and Natural Resources.",
-    "chamber": "Senate",
-    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6032",
-    "source": "US Congress",
-    "summary": "The bill would require AI data centers to report their energy and water usage to the Energy Information Administration. This would help track and manage resource consumption, informing policy and promoting greater efficiency."
-  },
-  {
-    "title": "A bill to require private health insurance plans to ensure that licensed health care professionals make adverse benefit determinations using their independent clinical judgment and that such determinations are not issued by, or dictated or determined by the output of, an artificial intelligence system, and for other purposes.",
-    "date": "2026-12-17",
-    "action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-    "chamber": "Senate",
-    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6062",
-    "source": "US Congress",
-    "summary": "This bill requires private health insurers to have licensed health\u2011care professionals make all adverse benefit decisions based on their own clinical judgment. It explicitly prohibits insurers from using artificial\u2011intelligence systems to create or dictate these determinations."
-  },
-  {
-    "title": "BRIDGE AI Act",
-    "date": "2026-11-18",
-    "action": "Referred to the House Committee on Homeland Security.",
-    "chamber": "House",
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11055",
-    "source": "US Congress",
-    "summary": "The BRIDGE AI Act is a proposed law that aims to create a clear framework for responsible AI development and deployment. It balances encouraging innovation with safeguards like transparency, accountability, and public trust, while promoting collaboration among industry, academia, and government."
-  },
-  {
-    "title": "To amend the National Defense Authorization Act for Fiscal Year 2021 to reauthorize the Center for Artificial Intelligence of the National Oceanic and Atmospheric Administration, and for other purposes.",
-    "date": "2026-12-16",
-    "action": "Referred to the Committee on Natural Resources, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-    "chamber": "House",
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11476",
-    "source": "US Congress",
-    "summary": "This amendment updates the National Defense Authorization Act for Fiscal Year\u202f2021 to extend and fund NOAA\u2019s Center for Artificial Intelligence, ensuring the center can continue its research and development work. It also includes other provisions aimed at supporting AI initiatives and related policy objectives."
-  },
-  {
-    "title": "To establish certain requirements with respect to AI-generated content and to establish the Commission on Artificial Intelligence Transparency, and for other purposes.",
-    "date": "2026-12-16",
-    "action": "Referred to the House Committee on Energy and Commerce.",
-    "chamber": "House",
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11474",
-    "source": "US Congress",
-    "summary": "The policy sets rules for how AI-generated content must be handled and creates a Commission on Artificial Intelligence Transparency. It also covers additional related matters to support these goals."
-  },
-  {
-    "title": "To direct the Secretary of Energy to publish guidance for electric utilities relating to artificial intelligence and cybersecurity, and to direct the Federal Energy Regulatory Commission to submit a report on applications for incentive-based rate treatments.",
-    "date": "2026-12-16",
-    "action": "Referred to the House Committee on Energy and Commerce.",
-    "chamber": "House",
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11487",
-    "source": "US Congress",
-    "summary": "This policy directs the Secretary of Energy to publish guidance for electric utilities on artificial intelligence and cybersecurity. It also instructs the Federal Energy Regulatory Commission to submit a report on applications for incentive-based rate treatments."
-  },
-  {
-    "title": "To establish the Federal Artificial Intelligence Commission, to require general purpose AI models with systemic risk be reviewed before public access, and for other purposes.",
-    "date": "2026-12-16",
-    "action": "Referred to the House Committee on Energy and Commerce.",
-    "chamber": "House",
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11497",
-    "source": "US Congress",
-    "summary": "The bill proposes creating a Federal Artificial Intelligence Commission to oversee AI development, policy, and regulation. It also requires that any general\u2011purpose AI models posing systemic risks be reviewed and cleared before they can be made publicly available."
-  },
-  {
-    "title": "Tax AI Data Centers Act",
-    "date": "2026-12-15",
-    "action": "Read twice and referred to the Committee on Finance.",
-    "chamber": "Senate",
-    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5962",
-    "source": "US Congress",
-    "summary": "The Tax AI Data Centers Act introduces new tax rules for data centers that power artificial\u2011intelligence services, either by giving tax incentives to encourage investment or by levying specific taxes to cover their infrastructure costs. Its goal is to balance promoting growth in AI computing with ensuring these facilities contribute fairly to public revenue."
+    "summary": "This act proposes to allocate federal funds to support research and evaluation of artificial intelligence technologies, ensuring they are safe, reliable, and aligned with societal values. The funding would help develop assessment tools, oversight mechanisms, and best practices for deploying AI across various sectors."
   },
   {
     "title": "CREATE AI Act of 2026",
@@ -159,88 +24,88 @@
     "chamber": "House",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/2385",
     "source": "US Congress",
-    "summary": "The CREATE AI Act of 2026 is a proposed law that sets out rules for how artificial intelligence systems can be designed, deployed, and monitored, with a focus on safety, transparency, and public trust. It establishes standards for ethical use, data privacy, and oversight mechanisms to help prevent harms and ensure AI technologies benefit society responsibly."
+    "summary": "The CREATE AI Act of 2026 establishes comprehensive regulations to ensure that artificial intelligence systems are safe, transparent, and aligned with public values. It sets out standards for development, deployment, and oversight, requiring companies to certify AI models, disclose algorithmic decision\u2011making, and provide mechanisms for accountability and user protection."
   },
   {
-    "title": "LIFT AI Act",
-    "date": "2026-12-15",
-    "action": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-    "chamber": "House",
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5584",
+    "title": "A resolution expressing the sense of the Senate regarding the importance of religious freedom, authoritative texts, and transparency in artificial intelligence systems.",
+    "date": "2026-09-23",
+    "action": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S4958; text: CR S4951)",
+    "chamber": "Senate",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/896",
     "source": "US Congress",
-    "summary": "The LIFT AI Act proposes a framework for developing and deploying artificial intelligence that prioritises fairness, transparency, and accountability, aiming to protect users from bias and misuse. It requires companies to disclose how AI systems work, assess risks, and implement safeguards to prevent discrimination and privacy violations."
+    "summary": "This Senate resolution stresses the importance of protecting religious freedom in the age of artificial intelligence. It calls for AI systems to be guided by authoritative texts and to operate with full transparency."
   },
   {
-    "title": "To amend the Communications Act of 1934 to establish technical and procedural standards for artificial or prerecorded voice systems created through generative artificial intelligence, and for other purposes.",
-    "date": "2025-01-13",
+    "title": "International Artificial Intelligence Safety Act of 2026",
+    "date": "2026-12-14",
+    "action": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "chamber": "House",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11406",
+    "source": "US Congress",
+    "summary": "The International Artificial Intelligence Safety Act of 2026 establishes a global framework for ensuring the safe and responsible development and deployment of AI systems. It requires member countries to set standards for risk assessment, transparency, and accountability, and to cooperate on oversight and enforcement to protect public safety and privacy."
+  },
+  {
+    "title": "Federal AI Regulator Act",
+    "date": "2026-12-16",
     "action": "Referred to the House Committee on Energy and Commerce.",
     "chamber": "House",
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/334",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11497",
     "source": "US Congress",
-    "summary": "This policy proposes changes to the Communications Act of 1934 to set technical and procedural guidelines for artificial or prerecorded voice systems generated by AI. The amendment also covers additional related purposes, aiming to regulate how AI voice technologies are used in communications."
+    "summary": "The Federal AI Regulator Act establishes a federal agency tasked with overseeing the development, deployment, and use of artificial intelligence across the United States. This law aims to create standards, enforce compliance, and ensure AI technologies are safe, ethical, and aligned with national interests."
   },
   {
-    "title": "A bill to require evidence-based safety cases for artificial intelligence systems used in high-risk military missions, establish requirements for approval of specific operational uses, ensure disclosure of material hazards, and provide accountability for undisclosed risks, and for other purposes.",
-    "date": "2026-12-16",
+    "title": "Expressing the sense of the House of Representatives that artificial intelligence should be referred to as Synthetic Intelligence, should not be recognized as a legal person and should not hold rights or exercise governmental authority under the Constitution or laws of the United States.",
+    "date": "2026-12-21",
+    "action": "Referred to the House Committee on Science, Space, and Technology.",
+    "chamber": "House",
+    "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1710",
+    "source": "US Congress",
+    "summary": "The House of Representatives says that artificial intelligence should be called Synthetic Intelligence and not be recognized as a legal person. It also states that AI should not have rights or any governmental authority under U.S. law."
+  },
+  {
+    "title": "K\u201312 AI Literacy and Readiness Act of 2026",
+    "date": "2026-12-21",
+    "action": "Placed on the Union Calendar, Calendar No. 823.",
+    "chamber": "House",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8747",
+    "source": "US Congress",
+    "summary": "The K\u201312 AI Literacy and Readiness Act of 2026 establishes a nationwide framework to incorporate AI education into K\u201112 curricula, ensuring that students gain foundational skills in understanding and responsibly using AI technologies. It also mandates teacher training, resource allocation, and policy oversight to support schools in preparing students, educators, and communities for an AI\u2011integrated future."
+  },
+  {
+    "title": "Open-Source AI Leadership Act",
+    "date": "2026-12-10",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "chamber": "Senate",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5896",
+    "source": "US Congress",
+    "summary": "The Open\u2011Source AI Leadership Act is designed to encourage transparency and collaboration in AI by promoting the release of open\u2011source AI models, data, and tools. It aims to foster broader innovation, reduce monopolistic control, and increase accountability by requiring key AI components to be publicly available for community scrutiny."
+  },
+  {
+    "title": "Tax AI Data Centers Act",
+    "date": "2026-12-15",
+    "action": "Read twice and referred to the Committee on Finance.",
+    "chamber": "Senate",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5962",
+    "source": "US Congress",
+    "summary": "The Tax AI Data Centers Act proposes a new tax on large data centers that power AI services, aiming to raise revenue and address environmental concerns. It would require operators to report energy usage and impose penalties for non\u2011compliance, with the tax proceeds earmarked for sustainable technology research."
+  },
+  {
+    "title": "NIST Nest of AI Expertise Act",
+    "date": "2026-12-11",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "chamber": "Senate",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5932",
+    "source": "US Congress",
+    "summary": "The NIST Nest of AI Expertise Act proposes to create a structured program within the National Institute of Standards and Technology to cultivate AI talent and foster interdisciplinary collaboration. It aims to strengthen AI capabilities by offering training, resources, and partnerships that enhance expertise across academia, industry, and government."
+  },
+  {
+    "title": "Defense Artificial Intelligence Oversight Act of 2026",
+    "date": "2026-11-30",
     "action": "Read twice and referred to the Committee on Armed Services.",
     "chamber": "Senate",
-    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5996",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5824",
     "source": "US Congress",
-    "summary": "This bill would require that any AI system used in dangerous military missions must have a proven safety case backed by evidence before it can be used. It also sets up rules for approving specific missions, forces disclosure of major hazards, and holds parties accountable if they hide risks."
-  },
-  {
-    "title": "A bill to require the Secretary of Homeland Security to partner with artificial intelligence cybersecurity defense providers, to reauthorize the State and Local Cybersecurity Grant Program, to establish a Federal cause of action and an affirmative defense regarding frontier artificial intelligence developers, to establish the Critical Infrastructure Cyber Recovery Fund, to authorize the National Laboratories to develop open-source artificial intelligence models, and for other purposes.",
-    "date": "2026-12-16",
-    "action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-    "chamber": "Senate",
-    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5981",
-    "source": "US Congress",
-    "summary": "The bill directs the Secretary of Homeland Security to partner with artificial\u2011intelligence cybersecurity providers and renews the State and Local Cybersecurity Grant Program to help protect critical infrastructure. It also creates legal tools to address AI developers, establishes a recovery fund for damaged infrastructure, and authorizes national laboratories to develop open\u2011source AI models."
-  },
-  {
-    "title": "A bill to establish a Federal examination program for certain developers of frontier artificial intelligence models to identify, assess, and monitor risks to the national security of the United States, and for other purposes.",
-    "date": "2026-12-16",
-    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-    "chamber": "Senate",
-    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6004",
-    "source": "US Congress",
-    "summary": "The bill proposes creating a federal examination program that will scrutinize developers of frontier AI models to identify, assess, and monitor risks to U.S. national security. It also includes additional measures to ensure oversight, compliance, and related policy objectives."
-  },
-  {
-    "title": "A bill to develop, validate, and maintain a Federal artificial intelligence risk assessment and safety framework for artificial intelligence applications across consequential domains.",
-    "date": "2026-12-16",
-    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-    "chamber": "Senate",
-    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5995",
-    "source": "US Congress",
-    "summary": "The bill proposes creating a federal framework to assess and manage the risks of artificial intelligence in critical sectors. It aims to develop, validate, and continually update this safety system to ensure AI applications are safe and reliable across consequential domains."
-  },
-  {
-    "title": "To establish independent oversight of artificial intelligence, duties for developers and deployers, protections for individuals affected by consequential decisions, and remedies for violations, and for other purposes.",
-    "date": "2026-12-15",
-    "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Oversight and Government Reform, and Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-    "chamber": "House",
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11453",
-    "source": "US Congress",
-    "summary": "The policy creates an independent body that will oversee the development and use of artificial intelligence. It sets duties for AI developers and deployers, protects people who are affected by major AI-driven decisions, and offers remedies when those duties are violated."
-  },
-  {
-    "title": "To amend the Internal Revenue Code of 1986 to establish an excise tax on energy usage by artificial intelligence data centers.",
-    "date": "2026-12-15",
-    "action": "Referred to the House Committee on Ways and Means.",
-    "chamber": "House",
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11462",
-    "source": "US Congress",
-    "summary": "The proposal would change the Internal Revenue Code to impose an excise tax on the electricity used by data centers that run artificial intelligence systems. This tax would generate revenue for the government while encouraging those facilities to use more efficient or renewable energy sources."
-  },
-  {
-    "title": "CREATE AI Act",
-    "date": "2026-04-29",
-    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-    "chamber": "Senate",
-    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4441",
-    "source": "US Congress",
-    "summary": "The CREATE AI Act is a regulatory framework aimed at ensuring that artificial intelligence systems are developed and deployed in a safe, transparent, and responsible manner. It sets standards for accountability, fairness, and oversight to protect users and promote ethical AI innovation."
+    "summary": "The Defense Artificial Intelligence Oversight Act of 2026 establishes a federal framework to oversee the development, deployment, and use of artificial intelligence systems within the U.S. defense sector. It requires transparency, accountability, and safety standards for AI technologies used in military applications, ensuring they align with national security and ethical guidelines."
   },
   {
     "title": "Moratorium on AI Data Centers Act",
@@ -249,7 +114,214 @@
     "chamber": "Senate",
     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5889",
     "source": "US Congress",
-    "summary": "The Moratorium on AI Data Centers Act proposes a temporary pause on building new AI data centers. It aims to give lawmakers time to evaluate environmental, energy, and infrastructure concerns before allowing further development."
+    "summary": "The Moratorium on AI Data Centers Act proposes a temporary halt on the construction and operation of large-scale AI data centers to address concerns such as energy consumption, carbon emissions, and environmental impact. It seeks to give lawmakers time to evaluate and regulate the rapid expansion of AI infrastructure before any further development proceeds."
+  },
+  {
+    "title": "To prevent foreign adversaries from threatening the national security of the United States by extracting key technical features of closed-source, American-owned artificial intelligence models, and for other purposes.",
+    "date": "2026-12-21",
+    "action": "Referred to the House Committee on Foreign Affairs.",
+    "chamber": "House",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11580",
+    "source": "US Congress",
+    "summary": "The policy is designed to protect U.S. national security by stopping foreign adversaries from stealing key technical details from American-owned, closed\u2011source AI models. It imposes strict export controls and requires thorough security reviews before any such models or related technologies can be shared or transferred abroad."
+  },
+  {
+    "title": "To require agencies to disclose to grant applicants if the agency uses artificial intelligence, to provide a human review if requested, and for other purposes.",
+    "date": "2026-12-21",
+    "action": "Referred to the House Committee on Oversight and Government Reform.",
+    "chamber": "House",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11607",
+    "source": "US Congress",
+    "summary": "The policy requires agencies to tell grant applicants whenever the agency uses artificial intelligence in its decisions. It also allows applicants to request a human review and covers other related uses of AI."
+  },
+  {
+    "title": "To provide for the retraining and support of workers displaced by automation technologies or artificial intelligence, to require Federal action during periods of elevated unemployment, and for other purposes.",
+    "date": "2026-12-21",
+    "action": "Referred to the Committee on Education and Workforce, and in addition to the Committees on Ways and Means, Energy and Commerce, Small Business, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "chamber": "House",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11604",
+    "source": "US Congress",
+    "summary": "The policy aims to help workers who lose jobs to automation or AI by offering retraining and support programs. It also requires the federal government to act when unemployment rises, among other related goals."
+  },
+  {
+    "title": "Artificial Intelligence Data Center Energy and Water Transparency Act of 2026",
+    "date": "2026-12-17",
+    "action": "Referred to the House Committee on Energy and Commerce.",
+    "chamber": "House",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11554",
+    "source": "US Congress",
+    "summary": "The Artificial Intelligence Data Center Energy and Water Transparency Act of 2026 requires AI data centers to publicly disclose detailed information on their energy consumption and water usage, ensuring that stakeholders can assess environmental impacts. The law also establishes reporting standards and oversight mechanisms to promote accountability and encourage more efficient, sustainable operations."
+  },
+  {
+    "title": "Tax AI Data Centers Act",
+    "date": "2026-12-15",
+    "action": "Referred to the House Committee on Ways and Means.",
+    "chamber": "House",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11462",
+    "source": "US Congress",
+    "summary": "The Tax AI Data Centers Act proposes new tax rules for AI data centers, focusing on how they should be taxed based on their energy use and the services they provide. The aim is to create a fair and transparent tax framework that encourages investment while ensuring data centers pay their share of public revenue."
+  },
+  {
+    "title": "Preventing AI Weapons in Policing Act of 2026",
+    "date": "2026-12-17",
+    "action": "Referred to the House Committee on the Judiciary.",
+    "chamber": "House",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11537",
+    "source": "US Congress",
+    "summary": "The Preventing AI Weapons in Policing Act of 2026 aims to stop law\u2011enforcement agencies from developing, acquiring, or deploying AI-powered weapons or autonomous weapon systems. It establishes strict oversight, accountability measures, and penalties to ensure that any use of AI in policing remains under clear human control and complies with established safety standards."
+  },
+  {
+    "title": "Fraudulent Artificial Intelligence Regulations (FAIR) Elections Act of 2026",
+    "date": "2026-06-11",
+    "action": "Read twice and referred to the Committee on Rules and Administration.",
+    "chamber": "Senate",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4774",
+    "source": "US Congress",
+    "summary": "The Fraudulent Artificial Intelligence Regulations (FAIR) Elections Act of 2026 establishes rules to prevent AI-generated misinformation from influencing voters. It requires political campaigns to disclose any AI tools used and imposes penalties for deploying deceptive AI content in election materials."
+  },
+  {
+    "title": "To provide wage insurance and transition support to workers displaced by AI-related workforce reductions, primarily funded by royalties on AI model revenue, and for other purposes.",
+    "date": "2026-12-17",
+    "action": "Referred to the Committee on Ways and Means, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "chamber": "House",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11577",
+    "source": "US Congress",
+    "summary": "The policy proposes using royalties from AI model revenue to fund wage insurance and support programs for workers who lose jobs due to AI-related reductions. It aims to help those workers transition to new employment or training opportunities."
+  },
+  {
+    "title": "A resolution expressing the sense of the Senate that the taxpayers of the United States must not be responsible for the bailout of artificial intelligence companies, their executives, or their investors, and that Congress must address the warning signs of systemic financial risk.",
+    "date": "2026-12-10",
+    "action": "Referred to the Committee on Banking, Housing, and Urban Affairs. (text: CR S6169-6170)",
+    "chamber": "Senate",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/995",
+    "source": "US Congress",
+    "summary": "The Senate says taxpayers should not be responsible for bailing out AI companies, their executives, or investors. Congress must take action to address early warning signs that these firms could pose a systemic financial risk."
+  },
+  {
+    "title": "A bill to amend the Worker Adjustment and Retraining Notification Act to support workers who are subject to an employment loss and increase visibility of the impact of artificial intelligence on employment, and for other purposes.",
+    "date": "2026-12-17",
+    "action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+    "chamber": "Senate",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6035",
+    "source": "US Congress",
+    "summary": "This bill amends the Worker Adjustment and Retraining Notification Act to give workers who lose jobs more support and to clarify how artificial intelligence is affecting employment. It also adds other related measures for workforce development and related purposes."
+  },
+  {
+    "title": "A bill to require reporting to the Energy Information Administration of energy and water consumption by artificial intelligence data centers, and for other purposes.",
+    "date": "2026-12-17",
+    "action": "Read twice and referred to the Committee on Energy and Natural Resources.",
+    "chamber": "Senate",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6032",
+    "source": "US Congress",
+    "summary": "This bill requires artificial intelligence data centers to report their energy and water usage to the Energy Information Administration. It also includes additional provisions for regulating and monitoring AI infrastructure."
+  },
+  {
+    "title": "A bill to require private health insurance plans to ensure that licensed health care professionals make adverse benefit determinations using their independent clinical judgment and that such determinations are not issued by, or dictated or determined by the output of, an artificial intelligence system, and for other purposes.",
+    "date": "2026-12-17",
+    "action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+    "chamber": "Senate",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6062",
+    "source": "US Congress",
+    "summary": "The bill mandates that private health insurance plans must have licensed health\u2011care professionals use their own clinical judgment to make adverse benefit determinations, and that these decisions cannot be made by or directed by the output of an artificial\u2011intelligence system. It also includes provisions for additional related purposes."
+  },
+  {
+    "title": "BRIDGE AI Act",
+    "date": "2026-11-18",
+    "action": "Referred to the House Committee on Homeland Security.",
+    "chamber": "House",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11055",
+    "source": "US Congress",
+    "summary": "The BRIDGE AI Act is a proposed law that creates rules for designing, testing, and using artificial\u2011intelligence systems to ensure they are safe, fair, and transparent. It also aims to protect users, promote accountability, and encourage responsible innovation in AI technology."
+  },
+  {
+    "title": "To amend the National Defense Authorization Act for Fiscal Year 2021 to reauthorize the Center for Artificial Intelligence of the National Oceanic and Atmospheric Administration, and for other purposes.",
+    "date": "2026-12-16",
+    "action": "Referred to the Committee on Natural Resources, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "chamber": "House",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11476",
+    "source": "US Congress",
+    "summary": "The bill proposes changes to the 2021 National Defense Authorization Act to extend funding and support for the Center for Artificial Intelligence within NOAA. It also includes additional provisions related to defense and research, though the details are not specified."
+  },
+  {
+    "title": "To establish certain requirements with respect to AI-generated content and to establish the Commission on Artificial Intelligence Transparency, and for other purposes.",
+    "date": "2026-12-16",
+    "action": "Referred to the House Committee on Energy and Commerce.",
+    "chamber": "House",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11474",
+    "source": "US Congress",
+    "summary": "This policy establishes rules for how AI\u2011generated content should be produced, disclosed, and monitored, aiming to protect users and ensure accountability. It also creates a new Commission on Artificial Intelligence Transparency to oversee compliance and addresses additional related measures."
+  },
+  {
+    "title": "To direct the Secretary of Energy to publish guidance for electric utilities relating to artificial intelligence and cybersecurity, and to direct the Federal Energy Regulatory Commission to submit a report on applications for incentive-based rate treatments.",
+    "date": "2026-12-16",
+    "action": "Referred to the House Committee on Energy and Commerce.",
+    "chamber": "House",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11487",
+    "source": "US Congress",
+    "summary": "The policy directs the Secretary of Energy to develop and publish guidance for electric utilities on the safe use of artificial intelligence and protection against cybersecurity threats. It also requires the Federal Energy Regulatory Commission to submit a report detailing how incentive\u2011based rate treatments are being applied in the industry."
+  },
+  {
+    "title": "LIFT AI Act",
+    "date": "2026-12-15",
+    "action": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "chamber": "House",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5584",
+    "source": "US Congress",
+    "summary": "The LIFT AI Act is a proposed law that seeks to make artificial intelligence systems more fair, transparent, and accountable. It requires companies to disclose how their AI models are trained and used, and sets up oversight to enforce these standards."
+  },
+  {
+    "title": "To amend the Communications Act of 1934 to establish technical and procedural standards for artificial or prerecorded voice systems created through generative artificial intelligence, and for other purposes.",
+    "date": "2025-01-13",
+    "action": "Referred to the House Committee on Energy and Commerce.",
+    "chamber": "House",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/334",
+    "source": "US Congress",
+    "summary": "The policy seeks to amend the Communications Act of 1934 so that artificial or prerecorded voice systems created with generative AI are governed by new technical and procedural standards. These standards aim to guide how such systems are built, used, and monitored to protect consumers and uphold communication integrity."
+  },
+  {
+    "title": "A bill to require evidence-based safety cases for artificial intelligence systems used in high-risk military missions, establish requirements for approval of specific operational uses, ensure disclosure of material hazards, and provide accountability for undisclosed risks, and for other purposes.",
+    "date": "2026-12-16",
+    "action": "Read twice and referred to the Committee on Armed Services.",
+    "chamber": "Senate",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5996",
+    "source": "US Congress",
+    "summary": "The bill requires that any AI system used in high\u2011risk military missions must be supported by a thorough, evidence\u2011based safety case before deployment. It also establishes specific approval requirements for each operational use, mandates disclosure of any significant hazards, and creates accountability measures for undisclosed risks."
+  },
+  {
+    "title": "A bill to require the Secretary of Homeland Security to partner with artificial intelligence cybersecurity defense providers, to reauthorize the State and Local Cybersecurity Grant Program, to establish a Federal cause of action and an affirmative defense regarding frontier artificial intelligence developers, to establish the Critical Infrastructure Cyber Recovery Fund, to authorize the National Laboratories to develop open-source artificial intelligence models, and for other purposes.",
+    "date": "2026-12-16",
+    "action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+    "chamber": "Senate",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5981",
+    "source": "US Congress",
+    "summary": "This bill requires the Secretary of Homeland Security to partner with artificial intelligence cybersecurity defense providers and renew the State and Local Cybersecurity Grant Program. It also establishes a federal cause of action and an affirmative defense for frontier AI developers, creates the Critical Infrastructure Cyber Recovery Fund, authorizes national laboratories to develop open\u2011source AI models, and includes additional related provisions."
+  },
+  {
+    "title": "A bill to establish a Federal examination program for certain developers of frontier artificial intelligence models to identify, assess, and monitor risks to the national security of the United States, and for other purposes.",
+    "date": "2026-12-16",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "chamber": "Senate",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6004",
+    "source": "US Congress",
+    "summary": "The bill proposes creating a federal program that would examine and monitor developers of advanced artificial\u2011intelligence models to identify, assess, and manage any risks these technologies pose to U.S. national security. It also includes provisions for additional related purposes beyond the security focus."
+  },
+  {
+    "title": "A bill to develop, validate, and maintain a Federal artificial intelligence risk assessment and safety framework for artificial intelligence applications across consequential domains.",
+    "date": "2026-12-16",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "chamber": "Senate",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5995",
+    "source": "US Congress",
+    "summary": "The bill proposes creating a federal framework to evaluate and manage the risks of artificial intelligence used in important sectors such as healthcare, finance, and national security. It would establish processes for developing, validating, and regularly updating this safety framework to keep it effective as AI technology evolves."
+  },
+  {
+    "title": "CREATE AI Act",
+    "date": "2026-04-29",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "chamber": "Senate",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4441",
+    "source": "US Congress",
+    "summary": "The CREATE AI Act is a legislative framework that sets out rules and safeguards for developing, deploying, and using artificial intelligence, aiming to protect safety, privacy, and transparency. It outlines responsibilities for AI developers, users, and regulators, and establishes penalties for non\u2011compliance to ensure accountability."
   },
   {
     "title": "Small Business Artificial Intelligence Advancement Act",
@@ -258,16 +330,7 @@
     "chamber": "House",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/3679",
     "source": "US Congress",
-    "summary": "The Small Business Artificial Intelligence Advancement Act is a legislative proposal designed to help small businesses adopt and develop artificial intelligence technologies. It seeks to provide funding, tax incentives, and resources that lower the barriers to entry for AI research, development, and deployment among small enterprises."
-  },
-  {
-    "title": "To advance artificial intelligence safety and mitigate catastrophic risk through development of common standards for artificial intelligence model testing, evaluation, and verification, establish artificial intelligence diplomacy with the People's Republic of China, and for other purposes.",
-    "date": "2026-12-14",
-    "action": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-    "chamber": "House",
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11406",
-    "source": "US Congress",
-    "summary": "The policy seeks to enhance AI safety and curb catastrophic risk by creating shared standards for testing, evaluating, and verifying AI models. It also proposes establishing AI diplomatic ties with the People's Republic of China and pursuing related objectives."
+    "summary": "The Small Business Artificial Intelligence Advancement Act is a law designed to help small businesses adopt and use artificial intelligence. It provides funding, training, and regulatory support while encouraging responsible use and collaboration with research partners."
   },
   {
     "title": "A bill to amend title 18, United States Code, to prohibit United States persons from advancing artificial intelligence capabilities within the People's Republic of China, and for other purposes.",
@@ -276,7 +339,7 @@
     "chamber": "Senate",
     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5950",
     "source": "US Congress",
-    "summary": "The bill would change U.S. law to forbid U.S. individuals and entities from helping develop or improve artificial\u2011intelligence technology inside China. It also includes additional provisions related to national security and export controls."
+    "summary": "This bill amends Title\u202f18 of the U.S. Code to forbid U.S. persons from developing or contributing to artificial intelligence capabilities in China, in order to prevent technology transfer that could strengthen China\u2019s AI industry. It also establishes enforcement measures and penalties to ensure compliance with U.S. national security interests."
   },
   {
     "title": "Protecting Consumers from Deceptive AI Act",
@@ -285,60 +348,6 @@
     "chamber": "House",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/8893",
     "source": "US Congress",
-    "summary": "The Protecting Consumers from Deceptive AI Act is a policy aimed at safeguarding consumers from misleading or dishonest AI practices. It establishes guidelines and regulations to ensure transparency and accountability in AI technologies."
-  },
-  {
-    "title": "Children's Artificial Intelligence Toy Safety Act of 2026",
-    "date": "2026-12-11",
-    "action": "Held at the desk.",
-    "chamber": "Senate",
-    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5171",
-    "source": "US Congress",
-    "summary": "The Children\u2019s Artificial Intelligence Toy Safety Act of 2026 is a law that sets rules to ensure AI-powered toys sold to kids are safe, reliable, and protect children\u2019s privacy. It requires manufacturers to meet strict safety standards, conduct thorough testing, and disclose how the toy uses AI and handles data."
-  },
-  {
-    "title": "China AI Threat Assessment Act",
-    "date": "2025-12-18",
-    "action": "Referred to the House Permanent Select Committee on Intelligence.",
-    "chamber": "House",
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6909",
-    "source": "US Congress",
-    "summary": "The China AI Threat Assessment Act is a proposed law designed to evaluate and address potential risks posed by artificial intelligence technologies developed or exported by China. It would create a framework for assessing threat levels, set national\u2011security guidelines, and recommend regulatory measures to mitigate those risks."
-  },
-  {
-    "title": "Expressing the sense of the House of Representatives that the taxpayers of the United States must not be responsible for the bailout of artificial intelligence companies, their executives, or their investors, and that Congress must address the warning signs of systemic financial risk.",
-    "date": "2026-12-10",
-    "action": "Referred to the House Committee on Financial Services.",
-    "chamber": "House",
-    "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1694",
-    "source": "US Congress",
-    "summary": "The House of Representatives says taxpayers should not be forced to fund bailouts of AI companies, their executives, or investors. It also urges Congress to take steps to address the warning signs of systemic financial risk."
-  },
-  {
-    "title": "A bill to direct the Secretary of Commerce to support the adoption and use of open artificial intelligence models developed by the United States persons, and for other purposes.",
-    "date": "2026-12-10",
-    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-    "chamber": "Senate",
-    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5896",
-    "source": "US Congress",
-    "summary": "This bill directs the Secretary of Commerce to support the adoption and use of open artificial intelligence models developed by U.S. persons. It also includes additional provisions for related purposes."
-  },
-  {
-    "title": "A bill to require the Director of National Intelligence to establish a pilot program to assess the feasibility and advisability of facilitating the secure sharing or exchange of threat information with certain United States developers, deployers, and operators of artificial intelligence models and critical enabling infrastructure, and for other purposes.",
-    "date": "2026-12-10",
-    "action": "Read twice and referred to the Select Committee on Intelligence.",
-    "chamber": "Senate",
-    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5894",
-    "source": "US Congress",
-    "summary": "The bill directs the Director of National Intelligence to set up a pilot program that looks into how feasible and safe it is to share threat information securely with select U.S. developers, deployers, and operators of AI models and critical enabling infrastructure. It also includes other related purposes for assessing the exchange of such information."
-  },
-  {
-    "title": "Liquid Cooling for AI Act of 2025",
-    "date": "2025-09-11",
-    "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-    "chamber": "House",
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5332",
-    "source": "US Congress",
-    "summary": "The Liquid Cooling for AI Act of 2025 establishes regulations for the use of liquid cooling technologies in AI hardware to improve energy efficiency and reduce heat\u2011related risks. It sets industry standards, compliance requirements, and encourages the adoption of environmentally friendly cooling solutions."
+    "summary": "The Act seeks to protect consumers from misleading or deceptive AI-generated content. It establishes rules for transparency, labeling, and accountability for AI systems that could influence consumer decisions."
   }
 ]
