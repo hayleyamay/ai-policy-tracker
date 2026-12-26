@@ -5,7 +5,7 @@
     "date": "2021-05-20T13:57:16Z",
     "url": "https://www.gov.uk/government/publications/artificial-intelligence-and-public-standards-government-response-to-report",
     "source": "Gov.UK",
-    "summary": "The UK government has released its response to the Committee's 2020 report on Artificial Intelligence and Public Standards, outlining its commitment to develop and enforce robust standards for AI systems. It stresses the importance of transparency, safety, and accountability, and announces specific steps such as establishing new regulatory frameworks, investing in public oversight, and fostering collaboration with industry and academia."
+    "summary": "The government is responding to the 2020 Committee report on AI and public standards by outlining its commitment to create clear regulations and guidelines that make AI systems trustworthy and safe for society. It emphasizes protecting citizens\u2019 rights, ensuring transparency, and encouraging innovation while addressing risks such as bias, privacy, and security."
   },
   {
     "title": "EM on EU Regulation 2024/1689 on Artificial Intelligence",
@@ -13,7 +13,7 @@
     "date": "2026-11-04T11:59:00Z",
     "url": "https://www.gov.uk/government/publications/em-on-eu-regulation-20241689-on-artificial-intelligence",
     "source": "Gov.UK",
-    "summary": "This regulation sets out a single set of rules across the EU for the design, use, and oversight of artificial intelligence, updating related laws and directives to create a cohesive legal framework. It aims to improve AI safety, accountability, and consumer trust while protecting fundamental rights and ensuring companies and developers can operate within clear, consistent guidelines."
+    "summary": "This document is the government\u2019s explanation of EU Regulation 2024/1689, which introduces uniform rules for the use of artificial intelligence across the Union. The regulation also revises and updates several existing EU laws and directives to better align them with the new AI framework."
   },
   {
     "title": "\u200b\u200bOfqual\u2019s approach to regulating the use of artificial intelligence in the qualifications sector\u200b",
@@ -21,7 +21,7 @@
     "date": "2026-07-16T08:30:05Z",
     "url": "https://www.gov.uk/government/publications/ofquals-approach-to-regulating-the-use-of-artificial-intelligence-in-the-qualifications-sector",
     "source": "Gov.UK",
-    "summary": "This document explains how Ofqual will set rules and oversight for using artificial intelligence in exams and qualifications. It was written in response to a request from senior education, science, and business ministers to ensure fair, secure, and reliable assessment practices."
+    "summary": "Ofqual is establishing guidelines to govern how artificial intelligence can be used in the qualifications sector, aiming to keep exams fair, reliable, and secure. The policy was released at the request of senior ministers to address concerns that AI could affect the integrity and quality of educational assessments."
   },
   {
     "title": "Report and impact assessment on Copyright and Artificial Intelligence",
@@ -29,7 +29,7 @@
     "date": "2026-03-18T11:03:00Z",
     "url": "https://www.gov.uk/government/publications/report-and-impact-assessment-on-copyright-and-artificial-intelligence",
     "source": "Gov.UK",
-    "summary": "The report examines how copyrighted works are used to train and develop AI systems, evaluating the legal and ethical implications of this practice. It offers recommendations that aim to balance protecting creators' rights with fostering innovation and responsible AI development."
+    "summary": "This report examines how AI developers use copyrighted materials, evaluating potential legal risks and ethical concerns. It offers recommendations for responsible use and ways to protect creators' rights while fostering innovation."
   },
   {
     "title": "Government response to the House of Lords Select Committee on Artificial Intelligence",
@@ -37,7 +37,7 @@
     "date": "2021-02-22T17:35:00Z",
     "url": "https://www.gov.uk/government/publications/government-response-to-the-house-of-lords-select-committee-on-artificial-intelligence",
     "source": "Gov.UK",
-    "summary": "The UK government has issued a response to the House of Lords AI report, saying it will take action to regulate and boost AI. It plans to invest more in research, set up better safety rules, and work closely with businesses to make sure AI is safe and useful."
+    "summary": "The UK Government has issued a response to the House of Lords Select Committee on Artificial Intelligence, addressing the committee\u2019s report titled \u201cAI in the UK: No Room for Complacency.\u201d It outlines the government\u2019s planned actions and commitments to improve AI governance, safety, and competitiveness while acknowledging the challenges highlighted by the committee."
   },
   {
     "title": "AI and Public Standards \u2013 Terms of Reference",
@@ -45,7 +45,7 @@
     "date": "2019-03-25T09:00:01Z",
     "url": "https://www.gov.uk/government/publications/ai-and-public-standards-terms-of-reference",
     "source": "Gov.UK",
-    "summary": "The document sets out the purpose, scope, and responsibilities of a committee that will examine how artificial intelligence should align with public standards. It also includes frequently asked questions to clarify the committee\u2019s objectives and expected outcomes."
+    "summary": "This document explains the purpose, scope, and rules for a committee that will review how artificial intelligence should fit into public standards, including common questions people have. It details the committee\u2019s goals, who can serve on it, how it will work, and what outcomes it should deliver to help shape clear public policies about AI."
   },
   {
     "title": "CSPL submission to Science and Technology Committee inquiry on Governance of AI",
@@ -53,7 +53,7 @@
     "date": "2023-04-12T09:24:47Z",
     "url": "https://www.gov.uk/government/publications/cspl-submission-to-science-and-technology-committee-inquiry-on-governance-of-ai",
     "source": "Gov.UK",
-    "summary": "CSPL has submitted written evidence to the Science and Technology Committee\u2019s inquiry on Governance of Artificial Intelligence. In its submission, the organisation outlines concerns about current AI practices and offers recommendations for stronger regulatory frameworks and ethical guidelines."
+    "summary": "CSPL has provided written evidence to the Science and Technology Committee\u2019s inquiry on the governance of Artificial Intelligence. In its submission, the organization outlines its concerns and offers recommendations for how AI should be regulated and overseen."
   },
   {
     "title": "Impact of AI on the regulation of medical products",
@@ -61,7 +61,7 @@
     "date": "2024-04-30T08:01:56Z",
     "url": "https://www.gov.uk/government/publications/impact-of-ai-on-the-regulation-of-medical-products",
     "source": "Gov.UK",
-    "summary": "This policy explains how artificial intelligence is changing the rules for medical products, focusing on safety, effectiveness, and ethical use. It outlines steps to apply the key principles from the AI White Paper to ensure new AI-driven medical devices meet regulatory standards."
+    "summary": "This policy examines how the growing use of AI will reshape the rules governing medical products, focusing on integrating the AI White Paper\u2019s principles into existing regulatory frameworks. It aims to ensure that AI\u2011driven medical devices remain safe, transparent, and accountable while aligning with broader AI governance goals."
   },
   {
     "title": "Defence Artificial Intelligence Strategy",
@@ -69,7 +69,7 @@
     "date": "2022-06-15T10:08:18Z",
     "url": "https://www.gov.uk/government/publications/defence-artificial-intelligence-strategy",
     "source": "Gov.UK",
-    "summary": "The Defence Artificial Intelligence Strategy aims to make the organization the most effective, efficient, trusted and influential AI\u2011powered defence entity for its size. It outlines plans to leverage AI for operational advantage, strengthen decision\u2011making, foster international collaboration, and uphold ethical and secure use of technology."
+    "summary": "The Defence Artificial Intelligence Strategy aims to position the organisation as the leading AI\u2011driven defence entity within its size, prioritising effectiveness, efficiency, trust, and influence. It outlines a commitment to harnessing advanced AI to strengthen defence capabilities, ensure responsible use, and build confidence among stakeholders."
   },
   {
     "title": "Transport artificial intelligence action plan",
@@ -77,6 +77,6 @@
     "date": "2025-06-09T23:00:00Z",
     "url": "https://www.gov.uk/government/publications/transport-artificial-intelligence-action-plan",
     "source": "Gov.UK",
-    "summary": "The Transport Artificial Intelligence Action Plan outlines how the Department for Transport will collaborate with the transport sector to harness AI opportunities and mitigate associated risks. It details strategies for implementation, regulation, and partnership to ensure safe and effective use of AI in transportation."
+    "summary": "The Department for Transport plans to partner with the transport sector to harness AI for improved efficiency, safety, and service delivery. At the same time, it will identify, assess, and manage potential risks to ensure responsible and trustworthy use of AI technologies."
   }
 ]
